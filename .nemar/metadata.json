@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "NOD-EEG",
-  "description": "NOD-EEG provides electroencephalography (EEG) recordings collected from the same subjects and using the same naturalistic ImageNet stimuli as the previously published NOD-fMRI dataset, extending the Natural Object Dataset (NOD) to include temporal dynamics of visual object recognition. Combined with companion MEG data, this multimodal resource enables investigation of neural mechanisms underlying object recognition across naturalistic scenes with both high spatial and high temporal resolution. The dataset includes raw and preprocessed EEG time series and epoched data, along with detailed trial-level event metadata.",
-  "methods_description": "EEG data were collected from subjects viewing naturalistic ImageNet stimuli identical to those used in the MEG and fMRI (NOD-fMRI) components of the dataset. Raw data are organized in BIDS format with subject and session directories; preprocessing was performed using MNE, producing cleaned continuous time series (.fif files) and concatenated epoch data per subject, with trial metadata including session, run, stimulus category, and subject responses documented in event CSV files.",
+  "description": "NOD-EEG is an electroencephalography dataset of human responses to naturalistic ImageNet object images. It extends the Natural Object Dataset-fMRI (NOD-fMRI) by recording EEG, and MEG in a companion dataset, from the same subjects viewing the same stimuli. Together the three modalities support study of object recognition with both high spatial and high temporal resolution. The dataset includes raw BIDS data, preprocessed continuous data, epoched data, and detailed trial-level metadata.",
+  "methods_description": "EEG was recorded from subjects viewing ImageNet naturalistic images across multiple sessions and runs. Raw data are organized in BIDS format using MNE-BIDS. Preprocessed continuous and epoched data are provided as MNE .fif files, with trial metadata linked to per-subject event tables.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -18,11 +18,6 @@
   },
   "keywords": [
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    },
-    {
       "term": "EEG"
     },
     {
@@ -32,10 +27,15 @@
       "term": "naturalistic stimuli"
     },
     {
-      "term": "visual cognition"
+      "term": "visual perception"
     },
     {
-      "term": "multimodal neuroimaging"
+      "term": "ImageNet"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -90,7 +90,7 @@
   ],
   "resource_type_general": "Dataset",
   "sizes": [
-    "26.1 GB (81384 files)"
+    "24.26 GB (81384 files)"
   ],
   "formats": [
     ".JPEG",
